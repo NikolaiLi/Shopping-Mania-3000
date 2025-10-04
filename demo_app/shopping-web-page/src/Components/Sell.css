@@ -1,0 +1,64 @@
+.sell-text {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 90vh;
+    background-color: #f8f8f8;
+    padding: 20px;
+  }
+  
+  .sell-text form {
+    background-color: #333333;
+    padding: 30px;
+    border-radius: 16px;
+    max-width: 500px;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+  }
+  
+  .sell-text input,
+  .sell-text textarea,
+  .sell-text select {
+    margin-bottom: 15px;
+    padding: 10px 12px;
+    border: 1px solid #333333;
+    border-radius: 8px;
+    font-size: 16px;
+    font-family: inherit;
+    background-color: #5f5a58;
+    color: lightgray;
+  } 
+
+  .sell-text ::placeholder {
+    color: lightgray;
+  }
+  
+  .sell-text textarea {
+    resize: vertical;
+    min-height: 80px;
+  }
+  
+  .sell-text button {
+    background-color: #ff9f00;;
+    color: white;
+    padding: 12px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: background-color 0.3s ease;
+  }
+  
+  .sell-text button:hover {
+    background-color: #ff9f44;;
+  }
+  
+  .sell-text p {
+    margin-top: 15px;
+    color: green;
+    font-weight: bold;
+    text-align: center;
+  }
+  
+  

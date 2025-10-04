@@ -1,0 +1,404 @@
+/* --- General Layout --- */
+#root {
+  padding: 0;
+  margin: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f9f9f9;
+}
+
+/* --- Header --- */
+header {
+  background-color: #333333;
+  padding: 1rem 2rem;
+  color: white;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  top: 0;
+  z-index: 1000;
+}
+
+header h1 {
+  margin: 0;
+  font-size: 2rem;
+  font-weight: 600;
+}
+
+/* --- Navigation --- */
+.menu-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 0.5rem;
+  flex-wrap: wrap;
+}
+
+/* Navigation Links */
+.menu-bar a {
+  color: white;
+  text-decoration: none;
+  margin: 0 1.5rem;
+  font-weight: 500;
+  transition: color 0.3s ease;
+}
+
+.sell {
+  background-color: #ff9f00;
+  padding-left: 20px;
+  padding-right: 20px;
+  padding-top: 5px;
+  padding-bottom: 5px;
+  border-radius: 5px;
+
+}
+
+.menu-bar a:hover {
+  color: #ff9f00;
+}
+
+/* --- Search Bar --- */
+.search-bar {
+  padding: 0.5rem 1rem;
+  border: 1px solid #ddd;
+  width: 250px;
+  border-radius: 25px;
+  margin-left: auto;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+}
+
+/* --- Cart Icon --- */
+.shopping-cart img {
+  width: 28px;
+  height: 28px;
+  transition: transform 0.2s ease;
+  background-color: #ff9f00;
+  padding: 10px;
+  border-radius: 20px;
+}
+
+.shopping-cart img:hover {
+  transform: scale(1.1);
+  filter: brightness(1.2);
+}
+
+/* --- Page Sections --- */
+.homepage, .clothing-detail, .cart, .clothing-item {
+  color: black;
+}
+
+/* --- Clothing Display --- */
+.clothes-display {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+  padding: 20px;
+}
+
+.clothes-display img {
+  width: 100%;
+  height: 250px;
+  object-fit: cover;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.clothes-display img:hover {
+  transform: scale(1.05);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+/* --- Product Card --- */
+.clothing-item {
+  background-color: white;
+  border-radius: 10px;
+  padding: 15px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  text-align: center;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.clothing-item:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.15);
+}
+
+.clothing-item .item-title {
+  font-size: 1.2rem;
+  font-weight: 600;
+  margin: 10px 0;
+}
+
+.clothing-item .item-price {
+  font-size: 1.1rem;
+  font-weight: 500;
+  color: #ff9f00;
+  margin-bottom: 10px;
+}
+
+.clothing-item .item-description {
+  font-size: 0.9rem;
+  color: #666;
+}
+
+/* --- Buttons --- */
+button {
+  padding: 0.7rem 1.2rem;
+  border: none;
+  background-color: #ff9f00;
+  color: white;
+  font-size: 1rem;
+  border-radius: 30px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+button:hover {
+  background-color: #e87a00;
+}
+
+/* --- Footer --- */
+footer {
+  background-color: #333333;
+  color: white;
+  text-align: center;
+  padding: 2rem;
+  font-size: 0.9rem;
+}
+
+footer a {
+  color: #ff9f00;
+  text-decoration: none;
+  margin: 0 0.5rem;
+}
+
+footer a:hover {
+  text-decoration: underline;
+}
+
+
+
+
+/* --- Clothing detail --- */
+
+.clothing-detail {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2rem;
+  align-items: center;
+  height: 80vh;
+}
+
+
+.clothing-detail-image {
+  width: auto;
+  height: 500px;
+  object-fit: contain;
+  padding-left: 3rem;
+}
+
+.clothing-detail-text {
+  text-align: left;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 1rem 0;
+}
+
+.clothing-detail {
+  margin: 30px;
+  max-height: 600px;
+  background: white;
+  padding: 1rem;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+.top-text {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.bottom-text {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+
+
+/* --- Cart --- */
+
+.cart-container {
+  display: flex;
+  gap: 2rem;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 2rem;
+  height: calc(100vh - 80px);
+}
+
+.cart-items {
+  flex: 3;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  padding-right: 1rem;
+}
+
+.cart-item {
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  gap: 1rem;
+  align-items: center;
+  background: white;
+  padding: 1.5rem;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+  min-height: 130px;
+  color: black;
+}
+
+.cart-item img {
+  width: 100px;
+  height: auto;
+  object-fit: contain;
+  border-radius: 8px;
+}
+
+.cart-item-details {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+  color: black;
+}
+
+.cart-item button {
+  background-color: orange;
+  border: none;
+  padding: 0.5rem 1rem;
+  border-radius: 999px;
+  cursor: pointer;
+  font-weight: bold;
+  color: white;
+}
+
+.cart-summary {
+  flex: 1;
+  align-self: flex-start;
+  height: fit-content;
+  background-color: #f5f5f5;
+  padding: 2rem;
+  border-left: 2px solid #ccc;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+  color: black;
+}
+
+.cart-summary h2,
+.cart-summary h3 {
+  margin-bottom: 1rem;
+}
+
+
+
+.menu-bar {
+  display: flex;
+  justify-content: space-between;
+}
+
+input.search-bar {
+  width: 260px;
+  border: 1px solid #ffffff;
+  padding: 9px 4px 9px 40px;
+  color: black;
+  background: white url("./assets/search.svg") no-repeat 13px;
+  border-radius: 20px;
+}
+
+/* Image gallery layout to be horizontal */
+.image-gallery {
+  display: flex;
+  flex-wrap: wrap;  /* Allows wrapping of images when needed */
+  justify-content: flex-start; /* Aligns items to the start of the container */
+  gap: 20px;  /* Adds space between images */
+}
+
+/* Regular image size */
+.gallery-img {
+  width: 200px; /* Regular size of the image */
+  height: auto;
+  transition: width 0.3s ease; /* Smooth transition */
+}
+
+/* Smaller image size when searching */
+.small-image {
+  width: 100px; /* Smaller size during search */
+  height: auto;
+}
+
+/* Optional: Style for the image box to maintain alignment */
+.image-box {
+  text-align: center;
+  width: 200px; /* Width of each image box */
+}
+
+/* --- Filters --- */
+.filter-clothes {
+  margin: 20px;
+}
+
+.filter-box {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  align-items: flex-end;
+  background-color: white;
+  padding: 20px;
+  border-radius: 15px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+  border: 1px solid #ddd;
+}
+
+.filter-title {
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: black;
+  margin-right: 10px;
+  flex-basis: 100%;
+}
+
+.filter-group {
+  display: flex;
+  flex-direction: column;
+  min-width: 150px;
+}
+
+.filter-group label {
+  margin-bottom: 5px;
+  font-size: 0.9rem;
+  color: #666;
+  font-weight: 500;
+}
+
+.filter-group select {
+  padding: 8px 12px;
+  border-radius: 999px;
+  border: 1px solid #ccc;
+  background-color: #fdfdfd;
+  font-size: 0.9rem;
+  color: #333;
+  box-shadow: 0 1px 4px rgba(0,0,0,0.05);
+  transition: border-color 0.3s ease;
+}
+
+.filter-group select:focus {
+  outline: none;
+  border-color: #ff9f00;
+}
+
+.filter-group-button {
+  display: flex;
+  align-items: flex-end;
+}
+
